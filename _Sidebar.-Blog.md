@@ -1,3 +1,4 @@
+# Hello World
 I have been itching to create a vector library in C for a while, but kept putting it off (this repository was created 3 years ago!<sup>[1]</sup>)
 
 The intent was to learn and get confident in C. But there was always more to learn and understand before getting started.
